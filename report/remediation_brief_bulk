@@ -1,0 +1,19 @@
+### 🛡️ CVE-2016-8745: Apache Tomcat Information Disclosure
+*   **The "Simple" Explanation (Feynman):** This vulnerability means your Apache Tomcat server, which helps run your web applications, might accidentally show off some sensitive information that it should keep secret. It's like a website builder's private notes or behind-the-scenes settings getting displayed to anyone who knows how to ask for them, instead of just the finished public webpage. Imagine you're running a restaurant, and you accidentally leave the recipe book for your secret sauce or the staff's schedule lying on a table where customers can see it, instead of keeping it safely in the kitchen. A curious customer could then learn your secrets or see private staff information.
+*   **The "Technical" Reality:**
+    *   **Affected Asset:** 192.168.1.174:8080
+    *   **Severity:** 5.3 (MEDIUM)
+    *   **Threat Context:** This vulnerability has a low EPSS score (0.00760), indicating a low probability of exploitation in the next 30 days. It is not listed in CISA's Known Exploited Vulnerabilities catalog.
+*   **How to Fix It (Remediation):** Upgrade your Apache Tomcat installation to version 8.5.9 or a later secure release.
+
+---
+
+### 🛡️ CVE-2017-5638: Apache Struts 2 RCE
+*   **The "Simple" Explanation (Feynman):** This is a very serious vulnerability where a critical component of your web application, Apache Struts 2, has a major flaw. It means that an attacker, by sending a specifically designed message to your website, can trick your server into running malicious commands they provide. Essentially, they can take complete control of your server and do whatever they want with it, like steal data, plant malware, or completely shut it down. Imagine your house has a 'smart' lock that opens if you send it a specific voice command. This flaw is like someone discovering that they can record any voice command they want, even a command like 'unlock door and give me all your valuables,' and your smart lock will blindly execute it without questioning who sent it. They don't even need to be inside; they can do it from outside your house.
+*   **The "Technical" Reality:**
+    *   **Affected Asset:** 10.0.0.15:443
+    *   **Severity:** 9.8 (CRITICAL)
+    *   **Threat Context:** This vulnerability has an extremely high EPSS score (0.97089), meaning there's a very high probability of it being exploited in the next 30 days. It is also listed in CISA's Known Exploited Vulnerabilities catalog, making it a **CRITICAL PRIORITY**.
+*   **How to Fix It (Remediation):** Immediately upgrade your Apache Struts 2 framework to version 2.3.32, 2.5.10.1, or a later secure release. If immediate upgrade is not possible, apply any recommended vendor-provided patches or workarounds to mitigate the risk until a full upgrade can be performed.
+
+---

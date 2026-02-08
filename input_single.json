@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "CVE_ID": "CVE-2017-0144",
+      "Affected Device": {"ip": "192.168.1.50"},
+      "Description": "EternalBlue SMB Remote Code Execution"
+    },
+    {
+      "CVE_ID": "CVE-2019-0708",
+      "Affected Device": {"ip": "192.168.1.50"},
+      "Description": "BlueKeep RDP Remote Code Execution"
+    },
+    {
+      "CVE_ID": "CVE-2021-44228",
+      "Affected Device": {"ip": "192.168.1.50"},
+      "Description": "Log4Shell Remote Code Execution"
+    },
+    {
+      "CVE_ID": "CVE-2014-0160",
+      "Affected Device": {"ip": "192.168.1.50"},
+      "Description": "Heartbleed OpenSSL Information Disclosure"
+    },
+    {
+      "CVE_ID": "CVE-2020-1472",
+      "Affected Device": {"ip": "192.168.1.50"},
+      "Description": "Zerologon Netlogon Privilege Escalation"
+    }
+  ]
+}

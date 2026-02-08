@@ -1,0 +1,122 @@
+{
+  "data": [
+    {
+      "CVE_ID": "CVE-2016-8745",
+      "Name": "Apache Tomcat Information Disclosure",
+      "Affected Device": {
+        "ip": "192.168.1.174",
+        "operatingSystem": "Microsoft Windows"
+      },
+      "Affected Port": 8080,
+      "Remediation": "Upgrade to Apache Tomcat version 8.5.9"
+    },
+    {
+      "CVE_ID": "CVE-2017-5638",
+      "Name": "Apache Struts 2 RCE",
+      "Affected Device": {
+        "ip": "10.0.0.15"
+      },
+      "Affected Port": 443
+    },
+    {
+      "CVE_ID": "CVE-2021-31956",
+      "Name": "Windows NTFS Elevation of Privilege",
+      "Affected Device": {
+        "ip": "172.16.0.10",
+        "operatingSystem": "Windows 10"
+      },
+      "Affected Port": 445,
+      "Description": "NTFS file system vulnerability allowing privilege escalation"
+    },
+    {
+      "CVE_ID": "CVE-2022-21894",
+      "Name": "Windows Kerberos Elevation of Privilege",
+      "Affected Device": {
+        "ip": "10.20.30.40",
+        "operatingSystem": "Windows Server 2019"
+      },
+      "Affected Port": 88,
+      "Description": "Kerberos authentication bypass vulnerability"
+    },
+    {
+      "CVE_ID": "CVE-2023-21674",
+      "Name": "Windows GDI Elevation of Privilege",
+      "Affected Device": {
+        "ip": "192.168.100.5",
+        "operatingSystem": "Windows 11"
+      },
+      "Affected Port": 3389,
+      "Description": "GDI+ remote code execution vulnerability"
+    },
+    {
+      "CVE_ID": "CVE-2020-0688",
+      "Name": "Microsoft Exchange Server RCE",
+      "Affected Device": {
+        "ip": "10.50.60.70",
+        "operatingSystem": "Windows Server 2016"
+      },
+      "Affected Port": 443,
+      "Description": "Exchange Server authentication bypass and RCE"
+    },
+    {
+      "CVE_ID": "CVE-2022-26134",
+      "Name": "Confluence Server Authentication Bypass",
+      "Affected Device": {
+        "ip": "172.31.0.50",
+        "operatingSystem": "Linux CentOS"
+      },
+      "Affected Port": 8080,
+      "Description": "Unauthenticated Confluence Server vulnerability"
+    },
+    {
+      "CVE_ID": "CVE-2021-45046",
+      "Name": "Apache Log4j Remote Code Execution",
+      "Affected Device": {
+        "ip": "10.100.50.25",
+        "operatingSystem": "Ubuntu 20.04"
+      },
+      "Affected Port": 8000,
+      "Description": "Log4j JNDI injection leading to RCE"
+    },
+    {
+      "CVE_ID": "CVE-2022-1786",
+      "Name": "Kubernetes Container Escape",
+      "Affected Device": {
+        "ip": "192.168.200.100",
+        "operatingSystem": "Ubuntu with Docker"
+      },
+      "Affected Port": 6443,
+      "Description": "Kubernetes privilege escalation vulnerability"
+    },
+    {
+      "CVE_ID": "CVE-2023-22527",
+      "Name": "JimuReport Template Injection",
+      "Affected Device": {
+        "ip": "10.200.10.15",
+        "operatingSystem": "CentOS 7"
+      },
+      "Affected Port": 8080,
+      "Description": "Server-side template injection in JimuReport"
+    },
+    {
+      "CVE_ID": "CVE-2022-41080",
+      "Name": "Microsoft Exchange Server CVE-2022-41080",
+      "Affected Device": {
+        "ip": "172.20.0.30",
+        "operatingSystem": "Windows Server 2019"
+      },
+      "Affected Port": 443,
+      "Description": "ProxyNotShell post-authentication RCE vulnerability"
+    },
+    {
+      "CVE_ID": "CVE-2023-46604",
+      "Name": "Apache OFBiz Remote Code Execution",
+      "Affected Device": {
+        "ip": "10.10.10.10",
+        "operatingSystem": "Linux Debian"
+      },
+      "Affected Port": 8080,
+      "Description": "XML-RPC deserialization RCE in OFBiz"
+    }
+  ]
+}
